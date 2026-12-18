@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI PDF Chatbot</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #eaf2f8;
+        }
+        .box {
+            background: white;
+            padding: 25px;
+            margin: 100px auto;
+            width: 350px;
+            border-radius: 10px;
+        }
+        button {
+            background: blue;
+            color: white;
+            padding: 10px;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>AI PDF Chatbot</h2>
+    <input type="file" accept=".pdf">
+    <br><br>
+    <input type="text" id="question"
+           placeholder="Ask a question">
+    <br><br>
+    <button onclick="ask()">Ask</button>
+    <p id="answer"></p>
+</div>
+
+<script>
+function ask() {
+    let q = document.getElementById("question").value;
+    document.getElementById("answer").innerHTML =
+        "Your question: " + q;
+}
+</script>
+
+</body>
+</html>
